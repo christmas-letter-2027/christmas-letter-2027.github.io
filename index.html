@@ -79,7 +79,8 @@ body:not(.go) .front>*{visibility:hidden}
 </div>
 
 <style>
-.stage{position:fixed;inset:0;overflow-y:auto;display:grid;justify-items:center;align-content:start;gap:26px;padding:max(34px,5.5vh) 16px 34px;visibility:hidden}
+.stage::-webkit-scrollbar{display:none}
+.stage{position:fixed;inset:0;overflow-y:auto;scrollbar-width:none;display:grid;justify-items:center;align-content:start;gap:26px;padding:max(34px,5.5vh) 16px 34px;visibility:hidden}
 .read .stage{visibility:visible}
 .letter{position:relative;width:min(100%,560px);color:var(--ink);background:var(--paper) url(paper.webp);background-size:auto,320px;box-shadow:0 24px 70px #000c;outline:0;padding:12px}
 .read .letter{animation:unfold 1s cubic-bezier(.2,.8,.25,1) both}
